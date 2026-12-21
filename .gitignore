@@ -1,0 +1,29 @@
+# Go
+/server/bin/
+/server/cue
+/bin/
+/cue
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.cxx/
+*.apk
+*.aab
+*.keystore
+*.jks
+!android/gradle/wrapper/gradle-wrapper.jar
+
+# Nix / dev environments
+result
+result-*
+.direnv/
+.devenv/
+
+# OS / editors
+.DS_Store
+.idea/
+*.iml
