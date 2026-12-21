@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal rounded waveform / cue mark -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M34,47a3,3 0 0,1 6,0v14a3,3 0 0,1 -6,0z" />
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M45,38a3,3 0 0,1 6,0v32a3,3 0 0,1 -6,0z" />
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M57,33a3,3 0 0,1 6,0v42a3,3 0 0,1 -6,0z" />
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M68,45a3,3 0 0,1 6,0v18a3,3 0 0,1 -6,0z" />
+</vector>

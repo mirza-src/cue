@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cue</string>
+    <string name="accessibility_service_label">Cue Capture Context</string>
+    <string name="accessibility_description">Captures the current screen, app package name, browser URL, and visible text only when you explicitly trigger Cue for voice feedback.</string>
+    <string name="notification_channel_name">Cue Captures</string>
+    <string name="notification_channel_desc">Status updates for uploaded feedback captures, draft PRs, and clarification requests.</string>
+</resources>

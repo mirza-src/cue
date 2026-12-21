@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cue.App" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/cue_bg</item>
+        <item name="android:colorBackground">@color/cue_bg</item>
+        <item name="android:textColorPrimary">@color/cue_text_primary</item>
+        <item name="android:textColorSecondary">@color/cue_text_secondary</item>
+        <item name="colorPrimary">@color/cue_accent</item>
+        <item name="colorAccent">@color/cue_accent</item>
+        <item name="android:statusBarColor">@color/cue_bg</item>
+        <item name="android:navigationBarColor">@color/cue_bg</item>
+    </style>
+
+    <style name="Theme.Cue.TranslucentOverlay" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

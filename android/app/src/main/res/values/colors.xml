@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cue_bg">#0E1014</color>
+    <color name="cue_surface">#181B22</color>
+    <color name="cue_surface_alt">#222630</color>
+    <color name="cue_border">#2E3442</color>
+    <color name="cue_text_primary">#F2F4F8</color>
+    <color name="cue_text_secondary">#9AA3B5</color>
+    <color name="cue_accent">#5EEAD4</color>
+    <color name="cue_accent_dim">#1B3D3A</color>
+    <color name="cue_danger">#F87171</color>
+    <color name="cue_warning">#FBBF24</color>
+    <color name="cue_ok">#4ADE80</color>
+    <color name="cue_overlay_bg">#E6151820</color>
+    <color name="cue_overlay_border">#59687890</color>
+</resources>
