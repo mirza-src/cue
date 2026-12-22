@@ -15,6 +15,7 @@ android/.cxx/
 *.aab
 *.keystore
 *.jks
+dist/
 !android/gradle/wrapper/gradle-wrapper.jar
 
 # Nix / dev environments
