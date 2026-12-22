@@ -135,7 +135,7 @@ in
 
         environment = {
           HOME = "/home/${cfg.user}";
-          PATH = servicePath;
+          PATH = lib.mkForce servicePath;
         };
 
         serviceConfig = {
